@@ -9,6 +9,6 @@ const photos = [
  {file:'rainbow-cloud.webp',title:'A little spectrum',category:'Atmosphere',alt:'A fragment of rainbow under towering clouds',ratio:'9/16'},
  {file:'ca-water.webp',title:'Form / 01',category:'Abstract',alt:'Monochrome detail of typography on a metal container',ratio:'3/4'},
  {file:'balloon-seller.webp',title:'Joy after dark',category:'Street',alt:'Balloon seller surrounded by colorful smiley balloons at night',ratio:'1/1'},
- {file:'arched-light.webp',title:'Where the light enters',category:'Abstract',alt:'Bright arched windows and purple lens flare in a dark interior',ratio:'1/1'}
+ {file:'arched-light.webp',title:'Where the light enters',category:'Abstract',alt:'Bright arched windows and purple lens flare in a dark interior',ratio:'1/1'},
  {file:'file_0000000086547209989588ae79b76781.jpg',title:'Bhola of Jim Corbett',category:'Animal',alt:'Magnificient Tiger named BHOLA drinking water from the pond',ratio:'4000/3000'}
 ];
